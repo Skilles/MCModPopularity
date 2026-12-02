@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-11-29T16:14:44.299Z",
+ "generatedAt": "2026-12-02T02:15:27.051Z",
  "sweepSize": {
   "mods": 10000,
   "modpacks": 5000
  },
  "sweptProjects": {
-  "cf": 270976,
-  "mr": 92241
+  "cf": 271112,
+  "mr": 92294
  },
  "activeDays": 90,
  "activitySample": 150,
- "cfExactFrom": "2026-11-29T15:12:29.519Z",
+ "cfExactFrom": "2026-12-02T01:26:11.394Z",
  "cfCategoryFactor": {
   "mods": 2.395,
   "modpacks": 3.658
  },
  "totals": {
   "cf": {
-   "mods": 136971,
+   "mods": 137015,
    "modsApprox": true,
-   "modpacks": 134005,
-   "downloads": 121810089172
+   "modpacks": 134097,
+   "downloads": 121810712955
   },
   "mr": {
-   "mods": 80302,
-   "modpacks": 19408,
-   "downloads": 19086562241
+   "mods": 80376,
+   "modpacks": 19409,
+   "downloads": 19158120308
   }
  },
  "families": [
@@ -33,31 +33,31 @@
    "key": "26.3",
    "date": "2026-09-15",
    "mr": {
-    "mods": 11816,
-    "modpacks": 1087,
+    "mods": 11913,
+    "modpacks": 1103,
     "activity": {
      "sampled": 150,
      "active": 144
     },
-    "downloads": 11981551953,
-    "downloadsWeighted": 1509621368,
+    "downloads": 12041973080,
+    "downloadsWeighted": 1518270776,
     "loaders": {
-     "forge": 3088,
-     "fabric": 11145,
-     "quilt": 3119,
-     "neoforge": 6339
+     "forge": 3111,
+     "fabric": 11237,
+     "quilt": 3136,
+     "neoforge": 6386
     }
    },
    "cf": {
-    "mods": 10649,
-    "modpacks": 649,
-    "downloads": 41657685893,
-    "downloadsWeighted": 4269606187,
+    "mods": 10677,
+    "modpacks": 655,
+    "downloads": 41657765334,
+    "downloadsWeighted": 4269623554,
     "loaders": {
-     "forge": 3071,
-     "fabric": 10967,
-     "quilt": 1811,
-     "neoforge": 8189
+     "forge": 3119,
+     "fabric": 11178,
+     "quilt": 1832,
+     "neoforge": 8339
     }
    },
    "versions": [
@@ -65,20 +65,20 @@
      "v": "26.3",
      "date": "2026-09-15",
      "mr": {
-      "mods": 11816,
-      "modpacks": 1087,
+      "mods": 11913,
+      "modpacks": 1103,
       "activity": {
        "sampled": 150,
        "active": 144
       },
-      "downloads": 11981551953,
-      "downloadsWeighted": 437632797
+      "downloads": 12041973080,
+      "downloadsWeighted": 440396919
      },
      "cf": {
-      "mods": 10649,
-      "modpacks": 649,
-      "downloads": 41657685893,
-      "downloadsWeighted": 1391032927
+      "mods": 10677,
+      "modpacks": 655,
+      "downloads": 41657765334,
+      "downloadsWeighted": 1391046307
      }
     }
    ]
@@ -87,31 +87,31 @@
    "key": "26.2",
    "date": "2026-06-16",
    "mr": {
-    "mods": 15586,
+    "mods": 15631,
     "modpacks": 1727,
     "activity": {
      "sampled": 150,
-     "active": 93
+     "active": 92
     },
-    "downloads": 12398431284,
-    "downloadsWeighted": 1578435185,
+    "downloads": 12450399710,
+    "downloadsWeighted": 1585225572,
     "loaders": {
-     "forge": 3785,
-     "fabric": 14684,
-     "quilt": 3732,
-     "neoforge": 7675
+     "forge": 3795,
+     "fabric": 14729,
+     "quilt": 3740,
+     "neoforge": 7696
     }
    },
    "cf": {
-    "mods": 12964,
-    "modpacks": 934,
-    "downloads": 44804656743,
-    "downloadsWeighted": 4693710371,
+    "mods": 12976,
+    "modpacks": 938,
+    "downloads": 44804727918,
+    "downloadsWeighted": 4693722996,
     "loaders": {
-     "forge": 3281,
-     "fabric": 11525,
-     "quilt": 2038,
-     "neoforge": 8657
+     "forge": 3313,
+     "fabric": 11645,
+     "quilt": 2055,
+     "neoforge": 8729
     }
    },
    "versions": [
@@ -119,20 +119,20 @@
      "v": "26.2",
      "date": "2026-06-16",
      "mr": {
-      "mods": 15586,
+      "mods": 15631,
       "modpacks": 1727,
       "activity": {
        "sampled": 150,
-       "active": 93
+       "active": 92
       },
-      "downloads": 12398431284,
-      "downloadsWeighted": 460158413
+      "downloads": 12450399710,
+      "downloadsWeighted": 462365015
      },
      "cf": {
-      "mods": 12964,
-      "modpacks": 934,
-      "downloads": 44804656743,
-      "downloadsWeighted": 1555888493
+      "mods": 12976,
+      "modpacks": 938,
+      "downloads": 44804727918,
+      "downloadsWeighted": 1555897517
      }
     }
    ]
@@ -141,31 +141,31 @@
    "key": "26.1",
    "date": "2026-04-09",
    "mr": {
-    "mods": 17532,
-    "modpacks": 1616,
+    "mods": 17578,
+    "modpacks": 1618,
     "activity": {
      "sampled": 150,
      "active": 89
     },
-    "downloads": 13450666182,
-    "downloadsWeighted": 1811236419,
+    "downloads": 13504935930,
+    "downloadsWeighted": 1818480831,
     "loaders": {
-     "forge": 3984,
-     "fabric": 15149,
-     "quilt": 3938,
-     "neoforge": 9617
+     "forge": 3994,
+     "fabric": 15189,
+     "quilt": 3948,
+     "neoforge": 9647
     }
    },
    "cf": {
-    "mods": 15157,
-    "modpacks": 979,
-    "downloads": 59263324554,
-    "downloadsWeighted": 7105870812,
+    "mods": 15171,
+    "modpacks": 981,
+    "downloads": 59263401782,
+    "downloadsWeighted": 7105888073,
     "loaders": {
-     "forge": 8370,
-     "fabric": 11184,
-     "quilt": 2718,
-     "neoforge": 12538
+     "forge": 8450,
+     "fabric": 11303,
+     "quilt": 2737,
+     "neoforge": 12658
     }
    },
    "versions": [
@@ -173,60 +173,60 @@
      "v": "26.1",
      "date": "2026-03-24",
      "mr": {
-      "mods": 12738,
-      "modpacks": 488,
+      "mods": 12762,
+      "modpacks": 490,
       "activity": {
        "sampled": 129,
        "active": 59
       },
-      "downloads": 11728489888,
-      "downloadsWeighted": 418805853
+      "downloads": 11776550757,
+      "downloadsWeighted": 420661256
      },
      "cf": {
-      "mods": 8540,
+      "mods": 8543,
       "modpacks": 203,
-      "downloads": 41027190536,
-      "downloadsWeighted": 1466555748
+      "downloads": 41027223144,
+      "downloadsWeighted": 1466557984
      }
     },
     {
      "v": "26.1.1",
      "date": "2026-04-01",
      "mr": {
-      "mods": 12277,
-      "modpacks": 367,
+      "mods": 12300,
+      "modpacks": 366,
       "activity": {
        "sampled": 133,
        "active": 68
       },
-      "downloads": 11825133681,
-      "downloadsWeighted": 435504661
+      "downloads": 11873105160,
+      "downloadsWeighted": 437389026
      },
      "cf": {
-      "mods": 7991,
+      "mods": 7993,
       "modpacks": 160,
-      "downloads": 43206410714,
-      "downloadsWeighted": 1590147983
+      "downloads": 43206442345,
+      "downloadsWeighted": 1590150122
      }
     },
     {
      "v": "26.1.2",
      "date": "2026-04-09",
      "mr": {
-      "mods": 16639,
-      "modpacks": 1426,
+      "mods": 16683,
+      "modpacks": 1428,
       "activity": {
        "sampled": 149,
        "active": 89
       },
-      "downloads": 13351385141,
-      "downloadsWeighted": 554701866
+      "downloads": 13405329370,
+      "downloadsWeighted": 557172838
      },
      "cf": {
-      "mods": 14340,
-      "modpacks": 881,
-      "downloads": 58711208683,
-      "downloadsWeighted": 2769589321
+      "mods": 14353,
+      "modpacks": 883,
+      "downloads": 58711285501,
+      "downloadsWeighted": 2769602663
      }
     }
    ]
@@ -235,31 +235,31 @@
    "key": "1.21",
    "date": "2025-12-09",
    "mr": {
-    "mods": 48544,
-    "modpacks": 10628,
+    "mods": 48601,
+    "modpacks": 10629,
     "activity": {
      "sampled": 150,
-     "active": 72
+     "active": 70
     },
-    "downloads": 17660522037,
-    "downloadsWeighted": 3350353026,
+    "downloads": 17729390867,
+    "downloadsWeighted": 3363701286,
     "loaders": {
-     "forge": 8124,
-     "fabric": 33504,
-     "quilt": 7369,
-     "neoforge": 28029
+     "forge": 8135,
+     "fabric": 33547,
+     "quilt": 7379,
+     "neoforge": 28075
     }
    },
    "cf": {
-    "mods": 51245,
-    "modpacks": 20261,
-    "downloads": 88240970569,
-    "downloadsWeighted": 13932056116,
+    "mods": 51270,
+    "modpacks": 20307,
+    "downloads": 88241548845,
+    "downloadsWeighted": 13932455746,
     "loaders": {
-     "forge": 22937,
-     "fabric": 22793,
-     "quilt": 4265,
-     "neoforge": 40971
+     "forge": 23079,
+     "fabric": 22926,
+     "quilt": 4285,
+     "neoforge": 41230
     }
    },
    "versions": [
@@ -267,240 +267,240 @@
      "v": "1.21",
      "date": "2024-06-13",
      "mr": {
-      "mods": 15877,
+      "mods": 15891,
       "modpacks": 1726,
       "activity": {
        "sampled": 145,
-       "active": 32
+       "active": 31
       },
-      "downloads": 14807122708,
-      "downloadsWeighted": 702020579
+      "downloads": 14860812567,
+      "downloadsWeighted": 704443420
      },
      "cf": {
-      "mods": 11216,
+      "mods": 11219,
       "modpacks": 1456,
-      "downloads": 65361461132,
-      "downloadsWeighted": 3445812699
+      "downloads": 65361503498,
+      "downloadsWeighted": 3445814535
      }
     },
     {
      "v": "1.21.1",
      "date": "2024-08-08",
      "mr": {
-      "mods": 34058,
-      "modpacks": 5365,
+      "mods": 34123,
+      "modpacks": 5366,
       "activity": {
        "sampled": 150,
-       "active": 65
+       "active": 63
       },
-      "downloads": 17365441381,
-      "downloadsWeighted": 1503644417
+      "downloads": 17432802319,
+      "downloadsWeighted": 1510168286
      },
      "cf": {
-      "mods": 41195,
-      "modpacks": 16416,
-      "downloads": 87232004382,
-      "downloadsWeighted": 7038678541
+      "mods": 41220,
+      "modpacks": 16458,
+      "downloads": 87232578433,
+      "downloadsWeighted": 7039070118
      }
     },
     {
      "v": "1.21.2",
      "date": "2024-10-22",
      "mr": {
-      "mods": 12242,
+      "mods": 12255,
       "modpacks": 199,
       "activity": {
        "sampled": 82,
        "active": 14
       },
-      "downloads": 8611614697,
-      "downloadsWeighted": 283756096
+      "downloads": 8646503933,
+      "downloadsWeighted": 284933159
      },
      "cf": {
-      "mods": 6157,
+      "mods": 6159,
       "modpacks": 93,
-      "downloads": 20772951650,
-      "downloadsWeighted": 623732136
+      "downloads": 20772961851,
+      "downloadsWeighted": 623732525
      }
     },
     {
      "v": "1.21.3",
      "date": "2024-10-23",
      "mr": {
-      "mods": 13439,
-      "modpacks": 511,
+      "mods": 13452,
+      "modpacks": 512,
       "activity": {
        "sampled": 116,
        "active": 18
       },
-      "downloads": 11590573028,
-      "downloadsWeighted": 395257351
+      "downloads": 11635578980,
+      "downloadsWeighted": 396811250
      },
      "cf": {
-      "mods": 7253,
-      "modpacks": 200,
-      "downloads": 34583551465,
-      "downloadsWeighted": 1077284675
+      "mods": 7254,
+      "modpacks": 201,
+      "downloads": 34583568045,
+      "downloadsWeighted": 1077285401
      }
     },
     {
      "v": "1.21.4",
      "date": "2024-12-03",
      "mr": {
-      "mods": 18233,
+      "mods": 18244,
       "modpacks": 1880,
       "activity": {
        "sampled": 130,
        "active": 23
       },
-      "downloads": 13172362364,
-      "downloadsWeighted": 508810426
+      "downloads": 13223662175,
+      "downloadsWeighted": 510797167
      },
      "cf": {
-      "mods": 12168,
-      "modpacks": 795,
-      "downloads": 46469295112,
-      "downloadsWeighted": 1684607197
+      "mods": 12171,
+      "modpacks": 796,
+      "downloads": 46469358152,
+      "downloadsWeighted": 1684610145
      }
     },
     {
      "v": "1.21.5",
      "date": "2025-03-25",
      "mr": {
-      "mods": 15549,
-      "modpacks": 1392,
+      "mods": 15560,
+      "modpacks": 1391,
       "activity": {
        "sampled": 120,
        "active": 22
       },
-      "downloads": 12356199359,
-      "downloadsWeighted": 445621314
+      "downloads": 12405521513,
+      "downloadsWeighted": 447464148
      },
      "cf": {
-      "mods": 8775,
-      "modpacks": 506,
-      "downloads": 41202947826,
-      "downloadsWeighted": 1350249479
+      "mods": 8777,
+      "modpacks": 507,
+      "downloads": 41202984035,
+      "downloadsWeighted": 1350251271
      }
     },
     {
      "v": "1.21.6",
      "date": "2025-06-17",
      "mr": {
-      "mods": 13908,
-      "modpacks": 651,
+      "mods": 13916,
+      "modpacks": 650,
       "activity": {
        "sampled": 120,
        "active": 16
       },
-      "downloads": 11714098599,
-      "downloadsWeighted": 391116663
+      "downloads": 11760071302,
+      "downloadsWeighted": 392701026
      },
      "cf": {
-      "mods": 7251,
-      "modpacks": 218,
-      "downloads": 35577780471,
-      "downloadsWeighted": 1058600703
+      "mods": 7252,
+      "modpacks": 219,
+      "downloads": 35577805044,
+      "downloadsWeighted": 1058601969
      }
     },
     {
      "v": "1.21.7",
      "date": "2025-06-30",
      "mr": {
-      "mods": 13979,
-      "modpacks": 708,
+      "mods": 13988,
+      "modpacks": 707,
       "activity": {
        "sampled": 119,
        "active": 15
       },
-      "downloads": 11857985405,
-      "downloadsWeighted": 395368438
+      "downloads": 11904582351,
+      "downloadsWeighted": 396976778
      },
      "cf": {
-      "mods": 7258,
+      "mods": 7259,
       "modpacks": 212,
-      "downloads": 37550465180,
-      "downloadsWeighted": 1112819762
+      "downloads": 37550486465,
+      "downloadsWeighted": 1112820889
      }
     },
     {
      "v": "1.21.8",
      "date": "2025-07-17",
      "mr": {
-      "mods": 18040,
+      "mods": 18050,
       "modpacks": 1556,
       "activity": {
        "sampled": 119,
        "active": 23
       },
-      "downloads": 12265803166,
-      "downloadsWeighted": 429357813
+      "downloads": 12315214964,
+      "downloadsWeighted": 431207287
      },
      "cf": {
-      "mods": 11919,
-      "modpacks": 684,
-      "downloads": 41309323446,
-      "downloadsWeighted": 1332225132
+      "mods": 11921,
+      "modpacks": 685,
+      "downloads": 41309363730,
+      "downloadsWeighted": 1332228175
      }
     },
     {
      "v": "1.21.9",
      "date": "2025-09-30",
      "mr": {
-      "mods": 13751,
-      "modpacks": 504,
+      "mods": 13761,
+      "modpacks": 505,
       "activity": {
        "sampled": 106,
        "active": 17
       },
-      "downloads": 10859766421,
-      "downloadsWeighted": 357372572
+      "downloads": 10903291306,
+      "downloadsWeighted": 358885786
      },
      "cf": {
-      "mods": 6872,
+      "mods": 6873,
       "modpacks": 178,
-      "downloads": 31833868991,
-      "downloadsWeighted": 929965869
+      "downloads": 31833890810,
+      "downloadsWeighted": 929967025
      }
     },
     {
      "v": "1.21.10",
      "date": "2025-10-07",
      "mr": {
-      "mods": 15952,
-      "modpacks": 1617,
+      "mods": 15962,
+      "modpacks": 1618,
       "activity": {
        "sampled": 117,
        "active": 25
       },
-      "downloads": 12053134333,
-      "downloadsWeighted": 417525389
+      "downloads": 12102291461,
+      "downloadsWeighted": 419369664
      },
      "cf": {
-      "mods": 8455,
-      "modpacks": 770,
-      "downloads": 39706718187,
-      "downloadsWeighted": 1243456998
+      "mods": 8456,
+      "modpacks": 773,
+      "downloads": 39706753985,
+      "downloadsWeighted": 1243459811
      }
     },
     {
      "v": "1.21.11",
      "date": "2025-12-09",
      "mr": {
-      "mods": 20791,
-      "modpacks": 3032,
+      "mods": 20813,
+      "modpacks": 3037,
       "activity": {
        "sampled": 117,
        "active": 44
       },
-      "downloads": 12463342455,
-      "downloadsWeighted": 460916025
+      "downloads": 12514833273,
+      "downloadsWeighted": 463101959
      },
      "cf": {
-      "mods": 12585,
-      "modpacks": 1459,
-      "downloads": 43237661368,
-      "downloadsWeighted": 1496955434
+      "mods": 12590,
+      "modpacks": 1462,
+      "downloads": 43237704671,
+      "downloadsWeighted": 1496957841
      }
     }
    ]
@@ -509,32 +509,32 @@
    "key": "1.20",
    "date": "2024-04-29",
    "mr": {
-    "mods": 37947,
+    "mods": 37991,
     "modpacks": 8433,
     "activity": {
      "sampled": 150,
-     "active": 42
+     "active": 41
     },
-    "downloads": 18184720628,
-    "downloadsWeighted": 3542719331,
+    "downloads": 18249532904,
+    "downloadsWeighted": 3554887469,
     "loaders": {
-     "forge": 26609,
-     "fabric": 20203,
-     "quilt": 5631,
-     "neoforge": 8031
+     "forge": 26655,
+     "fabric": 20225,
+     "quilt": 5640,
+     "neoforge": 8044
     }
    },
    "cf": {
-    "mods": 59047,
+    "mods": 59072,
     "modsApprox": true,
-    "modpacks": 44456,
-    "downloads": 98728026008,
-    "downloadsWeighted": 16681235470,
+    "modpacks": 44491,
+    "downloads": 98728313292,
+    "downloadsWeighted": 16681349699,
     "loaders": {
-     "forge": 51145,
-     "fabric": 18255,
-     "quilt": 4093,
-     "neoforge": 23271
+     "forge": 51350,
+     "fabric": 18399,
+     "quilt": 4121,
+     "neoforge": 23439
     }
    },
    "versions": [
@@ -548,135 +548,135 @@
        "sampled": 133,
        "active": 18
       },
-      "downloads": 13904561413,
-      "downloadsWeighted": 651134991
+      "downloads": 13952292432,
+      "downloadsWeighted": 653189383
      },
      "cf": {
-      "mods": 8599,
+      "mods": 8601,
       "modpacks": 519,
-      "downloads": 56199560479,
-      "downloadsWeighted": 2691815272
+      "downloads": 56199601996,
+      "downloadsWeighted": 2691817034
      }
     },
     {
      "v": "1.20.1",
      "date": "2023-06-12",
      "mr": {
-      "mods": 35763,
+      "mods": 35811,
       "modpacks": 7433,
       "activity": {
        "sampled": 149,
-       "active": 40
+       "active": 39
       },
-      "downloads": 18038187186,
-      "downloadsWeighted": 1685089481
+      "downloads": 18102051442,
+      "downloadsWeighted": 1690973069
      },
      "cf": {
-      "mods": 57499,
+      "mods": 57524,
       "modsApprox": true,
-      "modpacks": 43488,
-      "downloads": 97902883038,
-      "downloadsWeighted": 8933811036
+      "modpacks": 43523,
+      "downloads": 97903169755,
+      "downloadsWeighted": 8933920023
      }
     },
     {
      "v": "1.20.2",
      "date": "2023-09-20",
      "mr": {
-      "mods": 12102,
-      "modpacks": 595,
+      "mods": 12107,
+      "modpacks": 596,
       "activity": {
        "sampled": 123,
        "active": 12
       },
-      "downloads": 12590608195,
-      "downloadsWeighted": 482565111
+      "downloads": 12634980949,
+      "downloadsWeighted": 484158622
      },
      "cf": {
-      "mods": 7966,
-      "modpacks": 480,
-      "downloads": 44368122230,
-      "downloadsWeighted": 1627848937
+      "mods": 7967,
+      "modpacks": 481,
+      "downloads": 44368165109,
+      "downloadsWeighted": 1627850701
      }
     },
     {
      "v": "1.20.3",
      "date": "2023-12-04",
      "mr": {
-      "mods": 10128,
-      "modpacks": 115,
+      "mods": 10136,
+      "modpacks": 116,
       "activity": {
        "sampled": 90,
        "active": 9
       },
-      "downloads": 9512702087,
-      "downloadsWeighted": 339042088
+      "downloads": 9547508001,
+      "downloadsWeighted": 340230922
      },
      "cf": {
-      "mods": 5745,
+      "mods": 5746,
       "modpacks": 95,
-      "downloads": 25760743807,
-      "downloadsWeighted": 863766601
+      "downloads": 25760789387,
+      "downloadsWeighted": 863768488
      }
     },
     {
      "v": "1.20.4",
      "date": "2023-12-07",
      "mr": {
-      "mods": 13979,
-      "modpacks": 1256,
+      "mods": 13984,
+      "modpacks": 1257,
       "activity": {
        "sampled": 139,
        "active": 15
       },
-      "downloads": 14074778090,
-      "downloadsWeighted": 593662429
+      "downloads": 14123785993,
+      "downloadsWeighted": 595595752
      },
      "cf": {
-      "mods": 10118,
-      "modpacks": 778,
-      "downloads": 61805663506,
-      "downloadsWeighted": 2789309878
+      "mods": 10120,
+      "modpacks": 779,
+      "downloads": 61805724526,
+      "downloadsWeighted": 2789312501
      }
     },
     {
      "v": "1.20.5",
      "date": "2024-04-23",
      "mr": {
-      "mods": 9034,
+      "mods": 9042,
       "modpacks": 152,
       "activity": {
        "sampled": 94,
        "active": 9
       },
-      "downloads": 9671358864,
-      "downloadsWeighted": 328189912
+      "downloads": 9708170725,
+      "downloadsWeighted": 329418646
      },
      "cf": {
-      "mods": 4695,
+      "mods": 4697,
       "modpacks": 94,
-      "downloads": 22476471776,
-      "downloadsWeighted": 701305067
+      "downloads": 22476511201,
+      "downloadsWeighted": 701306685
      }
     },
     {
      "v": "1.20.6",
      "date": "2024-04-29",
      "mr": {
-      "mods": 11217,
-      "modpacks": 498,
+      "mods": 11227,
+      "modpacks": 499,
       "activity": {
        "sampled": 120,
        "active": 16
       },
-      "downloads": 11888257194,
-      "downloadsWeighted": 424814252
+      "downloads": 11932069149,
+      "downloadsWeighted": 426335703
      },
      "cf": {
-      "mods": 7411,
-      "modpacks": 248,
-      "downloads": 41147885898,
-      "downloadsWeighted": 1416229524
+      "mods": 7413,
+      "modpacks": 249,
+      "downloads": 41147940836,
+      "downloadsWeighted": 1416231868
      }
     }
    ]
@@ -685,31 +685,31 @@
    "key": "1.19",
    "date": "2023-03-14",
    "mr": {
-    "mods": 14676,
+    "mods": 14682,
     "modpacks": 1523,
     "activity": {
      "sampled": 150,
      "active": 21
     },
-    "downloads": 15563719067,
-    "downloadsWeighted": 2392562891,
+    "downloads": 15615615243,
+    "downloadsWeighted": 2399766472,
     "loaders": {
-     "forge": 9366,
-     "fabric": 9200,
-     "quilt": 3680,
-     "neoforge": 1155
+     "forge": 9371,
+     "fabric": 9204,
+     "quilt": 3678,
+     "neoforge": 1156
     }
    },
    "cf": {
-    "mods": 22746,
-    "modpacks": 14784,
-    "downloads": 91248647927,
-    "downloadsWeighted": 12944754210,
+    "mods": 22748,
+    "modpacks": 14785,
+    "downloads": 91248745818,
+    "downloadsWeighted": 12944772543,
     "loaders": {
-     "forge": 19897,
+     "forge": 19936,
      "fabric": 10000,
-     "quilt": 3097,
-     "neoforge": 8901
+     "quilt": 3104,
+     "neoforge": 8927
     }
    },
    "versions": [
@@ -717,100 +717,100 @@
      "v": "1.19",
      "date": "2022-06-07",
      "mr": {
-      "mods": 6222,
+      "mods": 6223,
       "modpacks": 137,
       "activity": {
        "sampled": 115,
        "active": 11
       },
-      "downloads": 10942510797,
-      "downloadsWeighted": 415560401
+      "downloads": 10979764875,
+      "downloadsWeighted": 416851821
      },
      "cf": {
       "mods": 7422,
       "modpacks": 995,
-      "downloads": 60299202443,
-      "downloadsWeighted": 2533100807
+      "downloads": 60299205265,
+      "downloadsWeighted": 2533100918
      }
     },
     {
      "v": "1.19.1",
      "date": "2022-07-27",
      "mr": {
-      "mods": 5792,
+      "mods": 5794,
       "modpacks": 80,
       "activity": {
        "sampled": 118,
        "active": 13
       },
-      "downloads": 11070198502,
-      "downloadsWeighted": 404081883
+      "downloads": 11108171846,
+      "downloadsWeighted": 405364166
      },
      "cf": {
       "mods": 6470,
       "modpacks": 316,
-      "downloads": 56426638744,
-      "downloadsWeighted": 2318077489
+      "downloads": 56426655096,
+      "downloadsWeighted": 2318078274
      }
     },
     {
      "v": "1.19.2",
      "date": "2022-08-05",
      "mr": {
-      "mods": 12536,
+      "mods": 12541,
       "modpacks": 1072,
       "activity": {
        "sampled": 147,
        "active": 19
       },
-      "downloads": 15163884547,
-      "downloadsWeighted": 905815250
+      "downloads": 15214235962,
+      "downloadsWeighted": 908432485
      },
      "cf": {
-      "mods": 19692,
-      "modpacks": 13212,
-      "downloads": 89891088752,
-      "downloadsWeighted": 6042812488
+      "mods": 19694,
+      "modpacks": 13213,
+      "downloads": 89891178531,
+      "downloadsWeighted": 6042826857
      }
     },
     {
      "v": "1.19.3",
      "date": "2022-12-07",
      "mr": {
-      "mods": 7065,
-      "modpacks": 258,
+      "mods": 7067,
+      "modpacks": 259,
       "activity": {
        "sampled": 132,
        "active": 9
       },
-      "downloads": 12506093538,
-      "downloadsWeighted": 477343901
+      "downloads": 12548398527,
+      "downloadsWeighted": 478832596
      },
      "cf": {
-      "mods": 6884,
-      "modpacks": 675,
-      "downloads": 59928203760,
-      "downloadsWeighted": 2447834701
+      "mods": 6885,
+      "modpacks": 676,
+      "downloads": 59928242522,
+      "downloadsWeighted": 2447836354
      }
     },
     {
      "v": "1.19.4",
      "date": "2023-03-14",
      "mr": {
-      "mods": 9295,
-      "modpacks": 522,
+      "mods": 9298,
+      "modpacks": 523,
       "activity": {
        "sampled": 141,
        "active": 14
       },
-      "downloads": 13454454865,
-      "downloadsWeighted": 561143432
+      "downloads": 13500098214,
+      "downloadsWeighted": 562841669
      },
      "cf": {
       "mods": 10261,
-      "modpacks": 830,
-      "downloads": 62273121328,
-      "downloadsWeighted": 2762585107
+      "modpacks": 831,
+      "downloads": 62273130682,
+      "downloadsWeighted": 2762585449
      }
     }
    ]
@@ -819,31 +819,31 @@
    "key": "1.18",
    "date": "2022-02-28",
    "mr": {
-    "mods": 9361,
-    "modpacks": 453,
+    "mods": 9369,
+    "modpacks": 454,
     "activity": {
      "sampled": 150,
      "active": 18
     },
-    "downloads": 13069359254,
-    "downloadsWeighted": 1752533887,
+    "downloads": 13113353549,
+    "downloadsWeighted": 1758011899,
     "loaders": {
-     "forge": 6251,
-     "fabric": 5891,
-     "quilt": 2196,
+     "forge": 6255,
+     "fabric": 5897,
+     "quilt": 2194,
      "neoforge": 841
     }
    },
    "cf": {
-    "mods": 17669,
-    "modpacks": 11300,
-    "downloads": 86031801404,
-    "downloadsWeighted": 11489201331,
+    "mods": 17671,
+    "modpacks": 11302,
+    "downloads": 86031870604,
+    "downloadsWeighted": 11489211252,
     "loaders": {
-     "forge": 15816,
-     "fabric": 8084,
-     "quilt": 2358,
-     "neoforge": 6599
+     "forge": 15838,
+     "fabric": 8100,
+     "quilt": 2360,
+     "neoforge": 6622
     }
    },
    "versions": [
@@ -851,60 +851,60 @@
      "v": "1.18",
      "date": "2021-11-30",
      "mr": {
-      "mods": 3814,
+      "mods": 3819,
       "modpacks": 44,
       "activity": {
        "sampled": 92,
        "active": 8
       },
-      "downloads": 7673296624,
-      "downloadsWeighted": 237128133
+      "downloads": 7700615891,
+      "downloadsWeighted": 237916802
      },
      "cf": {
-      "mods": 5406,
+      "mods": 5407,
       "modpacks": 480,
-      "downloads": 45917768832,
-      "downloadsWeighted": 1754432241
+      "downloads": 45917771583,
+      "downloadsWeighted": 1754432351
      }
     },
     {
      "v": "1.18.1",
      "date": "2021-12-10",
      "mr": {
-      "mods": 4303,
+      "mods": 4307,
       "modpacks": 56,
       "activity": {
        "sampled": 99,
        "active": 8
       },
-      "downloads": 8388062532,
-      "downloadsWeighted": 271525052
+      "downloads": 8417629341,
+      "downloadsWeighted": 272412686
      },
      "cf": {
       "mods": 6974,
       "modpacks": 2196,
-      "downloads": 63530249591,
-      "downloadsWeighted": 2873081523
+      "downloads": 63530284041,
+      "downloadsWeighted": 2873082952
      }
     },
     {
      "v": "1.18.2",
      "date": "2022-02-28",
      "mr": {
-      "mods": 9028,
-      "modpacks": 442,
+      "mods": 9036,
+      "modpacks": 443,
       "activity": {
        "sampled": 150,
        "active": 18
       },
-      "downloads": 13031274914,
-      "downloadsWeighted": 644485943
+      "downloads": 13075182200,
+      "downloadsWeighted": 646450884
      },
      "cf": {
-      "mods": 16732,
-      "modpacks": 9549,
-      "downloads": 85506889051,
-      "downloadsWeighted": 5332065961
+      "mods": 16734,
+      "modpacks": 9551,
+      "downloads": 85506957873,
+      "downloadsWeighted": 5332072367
      }
     }
    ]
@@ -913,31 +913,31 @@
    "key": "1.17",
    "date": "2021-07-06",
    "mr": {
-    "mods": 4232,
+    "mods": 4237,
     "modpacks": 125,
     "activity": {
      "sampled": 150,
      "active": 13
     },
-    "downloads": 8059089111,
-    "downloadsWeighted": 868444859,
+    "downloads": 8087552231,
+    "downloadsWeighted": 871314613,
     "loaders": {
-     "forge": 2230,
-     "fabric": 3284,
-     "quilt": 1097,
+     "forge": 2231,
+     "fabric": 3288,
+     "quilt": 1096,
      "neoforge": 589
     }
    },
    "cf": {
-    "mods": 8135,
-    "modpacks": 1032,
-    "downloads": 49037650811,
-    "downloadsWeighted": 5154276577,
+    "mods": 8136,
+    "modpacks": 1033,
+    "downloads": 49037661468,
+    "downloadsWeighted": 5154277507,
     "loaders": {
-     "forge": 6224,
-     "fabric": 5021,
-     "quilt": 1515,
-     "neoforge": 2953
+     "forge": 6229,
+     "fabric": 5023,
+     "quilt": 1516,
+     "neoforge": 2961
     }
    },
    "versions": [
@@ -945,40 +945,40 @@
      "v": "1.17",
      "date": "2021-06-08",
      "mr": {
-      "mods": 2707,
+      "mods": 2713,
       "modpacks": 33,
       "activity": {
        "sampled": 99,
        "active": 12
       },
-      "downloads": 5578824133,
-      "downloadsWeighted": 155349513
+      "downloads": 5599112128,
+      "downloadsWeighted": 155883512
      },
      "cf": {
-      "mods": 3502,
+      "mods": 3503,
       "modpacks": 217,
-      "downloads": 15468508472,
-      "downloadsWeighted": 549100692
+      "downloads": 15468510845,
+      "downloadsWeighted": 549100748
      }
     },
     {
      "v": "1.17.1",
      "date": "2021-07-06",
      "mr": {
-      "mods": 4122,
+      "mods": 4127,
       "modpacks": 122,
       "activity": {
        "sampled": 149,
        "active": 13
       },
-      "downloads": 8024692046,
-      "downloadsWeighted": 249445453
+      "downloads": 8053071383,
+      "downloadsWeighted": 250269067
      },
      "cf": {
-      "mods": 7800,
-      "modpacks": 921,
-      "downloads": 48821700436,
-      "downloadsWeighted": 1925938153
+      "mods": 7801,
+      "modpacks": 922,
+      "downloads": 48821711093,
+      "downloadsWeighted": 1925938615
      }
     }
    ]
@@ -987,31 +987,31 @@
    "key": "1.16",
    "date": "2021-01-14",
    "mr": {
-    "mods": 6210,
-    "modpacks": 305,
+    "mods": 6219,
+    "modpacks": 304,
     "activity": {
      "sampled": 150,
      "active": 22
     },
-    "downloads": 8869874594,
-    "downloadsWeighted": 1009508669,
+    "downloads": 8899987270,
+    "downloadsWeighted": 1012625423,
     "loaders": {
-     "forge": 4438,
-     "fabric": 3312,
-     "quilt": 939,
+     "forge": 4441,
+     "fabric": 3319,
+     "quilt": 938,
      "neoforge": 544
     }
    },
    "cf": {
-    "mods": 19469,
-    "modpacks": 16867,
-    "downloads": 75328527309,
-    "downloadsWeighted": 9712958882,
+    "mods": 19472,
+    "modpacks": 16869,
+    "downloads": 75328600051,
+    "downloadsWeighted": 9712968418,
     "loaders": {
-     "forge": 18834,
-     "fabric": 6338,
-     "quilt": 1514,
-     "neoforge": 4868
+     "forge": 18861,
+     "fabric": 6354,
+     "quilt": 1517,
+     "neoforge": 4893
     }
    },
    "versions": [
@@ -1019,120 +1019,120 @@
      "v": "1.16",
      "date": "2020-06-23",
      "mr": {
-      "mods": 1613,
+      "mods": 1619,
       "modpacks": 15,
       "activity": {
        "sampled": 42,
        "active": 10
       },
-      "downloads": 2305899324,
-      "downloadsWeighted": 52915573
+      "downloads": 2314242550,
+      "downloadsWeighted": 53101038
      },
      "cf": {
       "mods": 2668,
       "modpacks": 275,
-      "downloads": 9995300374,
-      "downloadsWeighted": 352938821
+      "downloads": 9995301309,
+      "downloadsWeighted": 352938836
      }
     },
     {
      "v": "1.16.1",
      "date": "2020-06-24",
      "mr": {
-      "mods": 1827,
+      "mods": 1833,
       "modpacks": 24,
       "activity": {
        "sampled": 53,
        "active": 10
       },
-      "downloads": 2976575335,
-      "downloadsWeighted": 75551151
+      "downloads": 2987238364,
+      "downloadsWeighted": 75809259
      },
      "cf": {
       "mods": 4249,
       "modpacks": 460,
-      "downloads": 38473416256,
-      "downloadsWeighted": 1492684256
+      "downloads": 38473417191,
+      "downloadsWeighted": 1492684272
      }
     },
     {
      "v": "1.16.2",
      "date": "2020-08-11",
      "mr": {
-      "mods": 2032,
+      "mods": 2038,
       "modpacks": 20,
       "activity": {
        "sampled": 66,
        "active": 12
       },
-      "downloads": 3903720313,
-      "downloadsWeighted": 99148313
+      "downloads": 3917266443,
+      "downloadsWeighted": 99478290
      },
      "cf": {
       "mods": 4206,
       "modpacks": 283,
-      "downloads": 38943482785,
-      "downloadsWeighted": 1443900092
+      "downloads": 38943490229,
+      "downloadsWeighted": 1443900390
      }
     },
     {
      "v": "1.16.3",
      "date": "2020-09-10",
      "mr": {
-      "mods": 2244,
+      "mods": 2250,
       "modpacks": 22,
       "activity": {
        "sampled": 75,
        "active": 12
       },
-      "downloads": 4455978622,
-      "downloadsWeighted": 118715583
+      "downloads": 4471454542,
+      "downloadsWeighted": 119110333
      },
      "cf": {
       "mods": 5242,
       "modpacks": 582,
-      "downloads": 52956288027,
-      "downloadsWeighted": 2341464821
+      "downloads": 52956327099,
+      "downloadsWeighted": 2341466437
      }
     },
     {
      "v": "1.16.4",
      "date": "2020-10-29",
      "mr": {
-      "mods": 2650,
+      "mods": 2656,
       "modpacks": 23,
       "activity": {
        "sampled": 88,
        "active": 12
       },
-      "downloads": 5277730907,
-      "downloadsWeighted": 154012319
+      "downloads": 5296068973,
+      "downloadsWeighted": 154516979
      },
      "cf": {
       "mods": 6880,
       "modpacks": 1712,
-      "downloads": 60846666731,
-      "downloadsWeighted": 2893996112
+      "downloads": 60846674175,
+      "downloadsWeighted": 2893996410
      }
     },
     {
      "v": "1.16.5",
      "date": "2021-01-14",
      "mr": {
-      "mods": 6032,
-      "modpacks": 298,
+      "mods": 6041,
+      "modpacks": 297,
       "activity": {
        "sampled": 149,
        "active": 22
       },
-      "downloads": 8827374624,
-      "downloadsWeighted": 357915161
+      "downloads": 8857394029,
+      "downloadsWeighted": 358863057
      },
      "cf": {
-      "mods": 18021,
-      "modpacks": 15468,
-      "downloads": 74982769086,
-      "downloadsWeighted": 4564185657
+      "mods": 18024,
+      "modpacks": 15470,
+      "downloads": 74982841828,
+      "downloadsWeighted": 4564191737
      }
     }
    ]
@@ -1141,31 +1141,31 @@
    "key": "1.15",
    "date": "2020-01-17",
    "mr": {
-    "mods": 1792,
+    "mods": 1799,
     "modpacks": 27,
     "activity": {
      "sampled": 150,
      "active": 20
     },
-    "downloads": 3290288592,
-    "downloadsWeighted": 283738709,
+    "downloads": 3301650292,
+    "downloadsWeighted": 284697552,
     "loaders": {
-     "forge": 1234,
-     "fabric": 1147,
+     "forge": 1235,
+     "fabric": 1153,
      "quilt": 588,
      "neoforge": 388
     }
    },
    "cf": {
-    "mods": 6760,
+    "mods": 6762,
     "modpacks": 1319,
-    "downloads": 49102652649,
-    "downloadsWeighted": 4957416171,
+    "downloads": 49102689040,
+    "downloadsWeighted": 4957419726,
     "loaders": {
-     "forge": 6209,
-     "fabric": 2310,
-     "quilt": 742,
-     "neoforge": 1895
+     "forge": 6213,
+     "fabric": 2313,
+     "quilt": 744,
+     "neoforge": 1899
     }
    },
    "versions": [
@@ -1173,60 +1173,60 @@
      "v": "1.15",
      "date": "2019-12-09",
      "mr": {
-      "mods": 1094,
+      "mods": 1100,
       "modpacks": 12,
       "activity": {
        "sampled": 72,
        "active": 16
       },
-      "downloads": 1738960577,
-      "downloadsWeighted": 36994702
+      "downloads": 1745173653,
+      "downloadsWeighted": 37123405
      },
      "cf": {
       "mods": 1428,
       "modpacks": 49,
-      "downloads": 8788285468,
-      "downloadsWeighted": 250298281
+      "downloads": 8788286403,
+      "downloadsWeighted": 250298296
      }
     },
     {
      "v": "1.15.1",
      "date": "2019-12-16",
      "mr": {
-      "mods": 1142,
+      "mods": 1148,
       "modpacks": 13,
       "activity": {
        "sampled": 79,
        "active": 16
       },
-      "downloads": 1895296398,
-      "downloadsWeighted": 41202541
+      "downloads": 1901942468,
+      "downloadsWeighted": 41343160
      },
      "cf": {
       "mods": 1843,
       "modpacks": 77,
-      "downloads": 19854858416,
-      "downloadsWeighted": 639343726
+      "downloads": 19854859351,
+      "downloadsWeighted": 639343741
      }
     },
     {
      "v": "1.15.2",
      "date": "2020-01-17",
      "mr": {
-      "mods": 1777,
+      "mods": 1784,
       "modpacks": 27,
       "activity": {
        "sampled": 150,
        "active": 20
       },
-      "downloads": 3289730635,
-      "downloadsWeighted": 92442995
+      "downloads": 3301091516,
+      "downloadsWeighted": 92744794
      },
      "cf": {
-      "mods": 6609,
+      "mods": 6611,
       "modpacks": 1303,
-      "downloads": 49016309220,
-      "downloadsWeighted": 2213794557
+      "downloads": 49016345611,
+      "downloadsWeighted": 2213796102
      }
     }
    ]
@@ -1235,31 +1235,31 @@
    "key": "1.14",
    "date": "2019-07-19",
    "mr": {
-    "mods": 1601,
+    "mods": 1606,
     "modpacks": 29,
     "activity": {
      "sampled": 150,
      "active": 21
     },
-    "downloads": 2952151612,
-    "downloadsWeighted": 245917107,
+    "downloads": 2962419584,
+    "downloadsWeighted": 246754694,
     "loaders": {
-     "forge": 1089,
-     "fabric": 1020,
-     "quilt": 537,
+     "forge": 1090,
+     "fabric": 1024,
+     "quilt": 536,
      "neoforge": 363
     }
    },
    "cf": {
-    "mods": 4672,
+    "mods": 4674,
     "modpacks": 635,
-    "downloads": 37694746172,
-    "downloadsWeighted": 3529021242,
+    "downloads": 37694754957,
+    "downloadsWeighted": 3529021993,
     "loaders": {
-     "forge": 4333,
-     "fabric": 1854,
-     "quilt": 641,
-     "neoforge": 1601
+     "forge": 4341,
+     "fabric": 1862,
+     "quilt": 647,
+     "neoforge": 1610
     }
    },
    "versions": [
@@ -1267,100 +1267,100 @@
      "v": "1.14",
      "date": "2019-04-23",
      "mr": {
-      "mods": 843,
+      "mods": 847,
       "modpacks": 13,
       "activity": {
        "sampled": 61,
        "active": 15
       },
-      "downloads": 1344443971,
-      "downloadsWeighted": 26998810
+      "downloads": 1349441203,
+      "downloadsWeighted": 27097264
      },
      "cf": {
       "mods": 962,
       "modpacks": 37,
-      "downloads": 5267204550,
-      "downloadsWeighted": 149139796
+      "downloads": 5267205485,
+      "downloadsWeighted": 149139811
      }
     },
     {
      "v": "1.14.1",
      "date": "2019-05-13",
      "mr": {
-      "mods": 842,
+      "mods": 846,
       "modpacks": 9,
       "activity": {
        "sampled": 55,
        "active": 15
       },
-      "downloads": 1322335565,
-      "downloadsWeighted": 26716648
+      "downloads": 1327137598,
+      "downloadsWeighted": 26811904
      },
      "cf": {
       "mods": 898,
       "modpacks": 31,
-      "downloads": 4927084608,
-      "downloadsWeighted": 125599705
+      "downloads": 4927085543,
+      "downloadsWeighted": 125599720
      }
     },
     {
      "v": "1.14.2",
      "date": "2019-05-27",
      "mr": {
-      "mods": 883,
+      "mods": 887,
       "modpacks": 13,
       "activity": {
        "sampled": 66,
        "active": 15
       },
-      "downloads": 1582615915,
-      "downloadsWeighted": 32308924
+      "downloads": 1588301174,
+      "downloadsWeighted": 32423205
      },
      "cf": {
       "mods": 1153,
       "modpacks": 37,
-      "downloads": 10600329709,
-      "downloadsWeighted": 287559799
+      "downloads": 10600330644,
+      "downloadsWeighted": 287559814
      }
     },
     {
      "v": "1.14.3",
      "date": "2019-06-24",
      "mr": {
-      "mods": 896,
+      "mods": 900,
       "modpacks": 11,
       "activity": {
        "sampled": 69,
        "active": 15
       },
-      "downloads": 1756811133,
-      "downloadsWeighted": 36044402
+      "downloads": 1763077323,
+      "downloadsWeighted": 36170999
      },
      "cf": {
       "mods": 1209,
       "modpacks": 49,
-      "downloads": 13463767904,
-      "downloadsWeighted": 389945741
+      "downloads": 13463768839,
+      "downloadsWeighted": 389945756
      }
     },
     {
      "v": "1.14.4",
      "date": "2019-07-19",
      "mr": {
-      "mods": 1585,
+      "mods": 1590,
       "modpacks": 24,
       "activity": {
        "sampled": 149,
        "active": 21
       },
-      "downloads": 2950183116,
-      "downloadsWeighted": 76342239
+      "downloads": 2960439554,
+      "downloadsWeighted": 76591659
      },
      "cf": {
-      "mods": 4519,
+      "mods": 4521,
       "modpacks": 614,
-      "downloads": 37454066801,
-      "downloadsWeighted": 1538459890
+      "downloads": 37454075586,
+      "downloadsWeighted": 1538460309
      }
     }
    ]
@@ -1369,31 +1369,31 @@
    "key": "1.13",
    "date": "2018-10-22",
    "mr": {
-    "mods": 618,
+    "mods": 623,
     "modpacks": 8,
     "activity": {
      "sampled": 150,
      "active": 19
     },
-    "downloads": 929729267,
-    "downloadsWeighted": 62368288,
+    "downloads": 932974938,
+    "downloadsWeighted": 62582735,
     "loaders": {
-     "forge": 475,
-     "fabric": 397,
-     "quilt": 322,
+     "forge": 476,
+     "fabric": 400,
+     "quilt": 321,
      "neoforge": 256
     }
    },
    "cf": {
     "mods": 963,
     "modpacks": 62,
-    "downloads": 11443169860,
-    "downloadsWeighted": 907324586,
+    "downloads": 11443204872,
+    "downloadsWeighted": 907327964,
     "loaders": {
-     "forge": 954,
-     "fabric": 496,
-     "quilt": 245,
-     "neoforge": 504
+     "forge": 961,
+     "fabric": 503,
+     "quilt": 251,
+     "neoforge": 511
     }
    },
    "versions": [
@@ -1401,14 +1401,14 @@
      "v": "1.13",
      "date": "2018-07-18",
      "mr": {
-      "mods": 459,
+      "mods": 463,
       "modpacks": 2,
       "activity": {
        "sampled": 69,
        "active": 13
       },
-      "downloads": 220670373,
-      "downloadsWeighted": 3501417
+      "downloads": 221561134,
+      "downloadsWeighted": 3514694
      },
      "cf": {
       "mods": 307,
@@ -1421,14 +1421,14 @@
      "v": "1.13.1",
      "date": "2018-08-22",
      "mr": {
-      "mods": 456,
+      "mods": 460,
       "modpacks": 2,
       "activity": {
        "sampled": 67,
        "active": 13
       },
-      "downloads": 134144323,
-      "downloadsWeighted": 1965195
+      "downloads": 134731760,
+      "downloadsWeighted": 1973260
      },
      "cf": {
       "mods": 246,
@@ -1441,20 +1441,20 @@
      "v": "1.13.2",
      "date": "2018-10-22",
      "mr": {
-      "mods": 613,
+      "mods": 618,
       "modpacks": 8,
       "activity": {
        "sampled": 150,
        "active": 19
       },
-      "downloads": 926475003,
-      "downloadsWeighted": 20775896
+      "downloads": 929711440,
+      "downloadsWeighted": 20845991
      },
      "cf": {
       "mods": 928,
       "modpacks": 59,
-      "downloads": 11325444317,
-      "downloadsWeighted": 364517861
+      "downloads": 11325479329,
+      "downloadsWeighted": 364519289
      }
     }
    ]
@@ -1463,31 +1463,31 @@
    "key": "1.12",
    "date": "2017-09-18",
    "mr": {
-    "mods": 2957,
+    "mods": 2962,
     "modpacks": 196,
     "activity": {
      "sampled": 150,
-     "active": 29
+     "active": 27
     },
-    "downloads": 2977257373,
-    "downloadsWeighted": 292297467,
+    "downloads": 2987844934,
+    "downloadsWeighted": 293322211,
     "loaders": {
-     "forge": 2816,
-     "fabric": 168,
-     "quilt": 65,
-     "neoforge": 87
+     "forge": 2817,
+     "fabric": 171,
+     "quilt": 64,
+     "neoforge": 86
     }
    },
    "cf": {
-    "mods": 14740,
-    "modpacks": 24566,
-    "downloads": 57174991265,
-    "downloadsWeighted": 9973090318,
+    "mods": 14742,
+    "modpacks": 24571,
+    "downloads": 57175047891,
+    "downloadsWeighted": 9973099222,
     "loaders": {
-     "forge": 15135,
-     "fabric": 1735,
-     "quilt": 522,
-     "neoforge": 2260
+     "forge": 15168,
+     "fabric": 1753,
+     "quilt": 530,
+     "neoforge": 2284
     }
    },
    "versions": [
@@ -1495,60 +1495,60 @@
      "v": "1.12",
      "date": "2017-06-02",
      "mr": {
-      "mods": 517,
+      "mods": 520,
       "modpacks": 3,
       "activity": {
        "sampled": 55,
        "active": 16
       },
-      "downloads": 1054931411,
-      "downloadsWeighted": 25028546
+      "downloads": 1058535619,
+      "downloadsWeighted": 25109316
      },
      "cf": {
-      "mods": 2795,
+      "mods": 2796,
       "modpacks": 605,
-      "downloads": 35048146250,
-      "downloadsWeighted": 2149931012
+      "downloads": 35048178861,
+      "downloadsWeighted": 2149932361
      }
     },
     {
      "v": "1.12.1",
      "date": "2017-08-03",
      "mr": {
-      "mods": 480,
+      "mods": 483,
       "modpacks": 2,
       "activity": {
        "sampled": 53,
        "active": 16
       },
-      "downloads": 1008531494,
-      "downloadsWeighted": 24769111
+      "downloads": 1012004969,
+      "downloadsWeighted": 24849129
      },
      "cf": {
-      "mods": 2500,
+      "mods": 2501,
       "modpacks": 506,
-      "downloads": 33895869206,
-      "downloadsWeighted": 2061096064
+      "downloads": 33895901876,
+      "downloadsWeighted": 2061097420
      }
     },
     {
      "v": "1.12.2",
      "date": "2017-09-18",
      "mr": {
-      "mods": 2947,
+      "mods": 2952,
       "modpacks": 196,
       "activity": {
        "sampled": 149,
-       "active": 29
+       "active": 27
       },
-      "downloads": 2967787704,
-      "downloadsWeighted": 126515750
+      "downloads": 2978348532,
+      "downloadsWeighted": 126943113
      },
      "cf": {
-      "mods": 14524,
-      "modpacks": 24350,
-      "downloads": 57126301958,
-      "downloadsWeighted": 6360742535
+      "mods": 14526,
+      "modpacks": 24355,
+      "downloads": 57126358584,
+      "downloadsWeighted": 6360749324
      }
     }
    ]
@@ -1557,31 +1557,31 @@
    "key": "1.11",
    "date": "2016-12-21",
    "mr": {
-    "mods": 479,
+    "mods": 484,
     "modpacks": 6,
     "activity": {
      "sampled": 150,
      "active": 24
     },
-    "downloads": 820582138,
-    "downloadsWeighted": 53107895,
+    "downloads": 823473029,
+    "downloadsWeighted": 53287343,
     "loaders": {
-     "forge": 364,
-     "fabric": 118,
-     "quilt": 43,
-     "neoforge": 39
+     "forge": 365,
+     "fabric": 121,
+     "quilt": 42,
+     "neoforge": 38
     }
    },
    "cf": {
     "mods": 2550,
     "modpacks": 621,
-    "downloads": 32843542741,
-    "downloadsWeighted": 3783799373,
+    "downloads": 32843575304,
+    "downloadsWeighted": 3783802588,
     "loaders": {
-     "forge": 2533,
-     "fabric": 428,
-     "quilt": 112,
-     "neoforge": 597
+     "forge": 2540,
+     "fabric": 436,
+     "quilt": 118,
+     "neoforge": 604
     }
    },
    "versions": [
@@ -1589,34 +1589,34 @@
      "v": "1.11",
      "date": "2016-11-14",
      "mr": {
-      "mods": 282,
+      "mods": 286,
       "modpacks": 2,
       "activity": {
        "sampled": 75,
        "active": 16
       },
-      "downloads": 354872526,
-      "downloadsWeighted": 6848592
+      "downloads": 356212119,
+      "downloadsWeighted": 6872511
      },
      "cf": {
       "mods": 1169,
       "modpacks": 67,
-      "downloads": 15650095557,
-      "downloadsWeighted": 734637052
+      "downloads": 15650128120,
+      "downloadsWeighted": 734638385
      }
     },
     {
      "v": "1.11.1",
      "date": "2016-12-20",
      "mr": {
-      "mods": 215,
+      "mods": 218,
       "modpacks": 2,
       "activity": {
        "sampled": 43,
        "active": 14
       },
-      "downloads": 141850520,
-      "downloadsWeighted": 1998709
+      "downloads": 142497058,
+      "downloadsWeighted": 2007446
      },
      "cf": {
       "mods": 465,
@@ -1629,20 +1629,20 @@
      "v": "1.11.2",
      "date": "2016-12-21",
      "mr": {
-      "mods": 476,
+      "mods": 481,
       "modpacks": 6,
       "activity": {
        "sampled": 149,
        "active": 24
       },
-      "downloads": 817237793,
-      "downloadsWeighted": 21498879
+      "downloads": 820119308,
+      "downloadsWeighted": 21566413
      },
      "cf": {
       "mods": 2435,
       "modpacks": 593,
-      "downloads": 32690273335,
-      "downloadsWeighted": 2078907899
+      "downloads": 32690305898,
+      "downloadsWeighted": 2078909231
      }
     }
    ]
@@ -1651,31 +1651,31 @@
    "key": "1.10",
    "date": "2016-06-23",
    "mr": {
-    "mods": 550,
+    "mods": 555,
     "modpacks": 8,
     "activity": {
      "sampled": 148,
      "active": 24
     },
-    "downloads": 903372345,
-    "downloadsWeighted": 61886246,
+    "downloads": 906508610,
+    "downloadsWeighted": 62093936,
     "loaders": {
-     "forge": 416,
-     "fabric": 119,
-     "quilt": 44,
-     "neoforge": 39
+     "forge": 417,
+     "fabric": 122,
+     "quilt": 43,
+     "neoforge": 38
     }
    },
    "cf": {
     "mods": 3095,
     "modpacks": 2447,
-    "downloads": 34871293931,
-    "downloadsWeighted": 4205203344,
+    "downloads": 34871327513,
+    "downloadsWeighted": 4205206673,
     "loaders": {
-     "forge": 3079,
-     "fabric": 419,
-     "quilt": 105,
-     "neoforge": 610
+     "forge": 3085,
+     "fabric": 427,
+     "quilt": 111,
+     "neoforge": 617
     }
    },
    "versions": [
@@ -1683,34 +1683,34 @@
      "v": "1.10",
      "date": "2016-06-08",
      "mr": {
-      "mods": 123,
+      "mods": 126,
       "modpacks": 1,
       "activity": {
        "sampled": 65,
        "active": 16
       },
-      "downloads": 408042066,
-      "downloadsWeighted": 7980042
+      "downloads": 409513393,
+      "downloadsWeighted": 8006210
      },
      "cf": {
       "mods": 1116,
       "modpacks": 119,
-      "downloads": 15059773941,
-      "downloadsWeighted": 745731851
+      "downloads": 15059774876,
+      "downloadsWeighted": 745731866
      }
     },
     {
      "v": "1.10.1",
      "date": "2016-06-22",
      "mr": {
-      "mods": 218,
+      "mods": 221,
       "modpacks": 2,
       "activity": {
        "sampled": 42,
        "active": 14
       },
-      "downloads": 141601971,
-      "downloadsWeighted": 2048956
+      "downloads": 142250155,
+      "downloadsWeighted": 2057840
      },
      "cf": {
       "mods": 514,
@@ -1723,20 +1723,20 @@
      "v": "1.10.2",
      "date": "2016-06-23",
      "mr": {
-      "mods": 507,
+      "mods": 512,
       "modpacks": 8,
       "activity": {
        "sampled": 148,
        "active": 24
       },
-      "downloads": 861135743,
-      "downloadsWeighted": 23638045
+      "downloads": 864175436,
+      "downloadsWeighted": 23712917
      },
      "cf": {
       "mods": 3057,
       "modpacks": 2421,
-      "downloads": 34748070057,
-      "downloadsWeighted": 2396345274
+      "downloads": 34748103639,
+      "downloadsWeighted": 2396346722
      }
     }
    ]
@@ -1745,31 +1745,31 @@
    "key": "1.9",
    "date": "2016-05-10",
    "mr": {
-    "mods": 360,
+    "mods": 363,
     "modpacks": 7,
     "activity": {
      "sampled": 150,
      "active": 30
     },
-    "downloads": 605365778,
-    "downloadsWeighted": 37375685,
+    "downloads": 607339200,
+    "downloadsWeighted": 37490526,
     "loaders": {
-     "forge": 245,
-     "fabric": 114,
-     "quilt": 42,
-     "neoforge": 38
+     "forge": 244,
+     "fabric": 117,
+     "quilt": 41,
+     "neoforge": 37
     }
    },
    "cf": {
     "mods": 1679,
     "modpacks": 225,
-    "downloads": 19272303218,
-    "downloadsWeighted": 1913836808,
+    "downloads": 19272304153,
+    "downloadsWeighted": 1913836860,
     "loaders": {
-     "forge": 1659,
-     "fabric": 310,
-     "quilt": 93,
-     "neoforge": 376
+     "forge": 1665,
+     "fabric": 317,
+     "quilt": 99,
+     "neoforge": 382
     }
    },
    "versions": [
@@ -1777,34 +1777,34 @@
      "v": "1.9",
      "date": "2016-02-29",
      "mr": {
-      "mods": 252,
+      "mods": 255,
       "modpacks": 1,
       "activity": {
        "sampled": 97,
        "active": 21
       },
-      "downloads": 374218856,
-      "downloadsWeighted": 7273223
+      "downloads": 375538554,
+      "downloadsWeighted": 7296260
      },
      "cf": {
       "mods": 1033,
       "modpacks": 93,
-      "downloads": 13462362159,
-      "downloadsWeighted": 591019755
+      "downloads": 13462363094,
+      "downloadsWeighted": 591019770
      }
     },
     {
      "v": "1.9.2",
      "date": "2016-03-30",
      "mr": {
-      "mods": 187,
+      "mods": 190,
       "modpacks": 1,
       "activity": {
        "sampled": 59,
        "active": 17
       },
-      "downloads": 131599759,
-      "downloadsWeighted": 1766629
+      "downloads": 132211029,
+      "downloadsWeighted": 1774623
      },
      "cf": {
       "mods": 216,
@@ -1817,14 +1817,14 @@
      "v": "1.9.1",
      "date": "2016-03-30",
      "mr": {
-      "mods": 187,
+      "mods": 190,
       "modpacks": 2,
       "activity": {
        "sampled": 59,
        "active": 17
       },
-      "downloads": 131598687,
-      "downloadsWeighted": 1766614
+      "downloads": 132209944,
+      "downloadsWeighted": 1774608
      },
      "cf": {
       "mods": 199,
@@ -1837,34 +1837,34 @@
      "v": "1.9.4",
      "date": "2016-05-10",
      "mr": {
-      "mods": 356,
+      "mods": 359,
       "modpacks": 6,
       "activity": {
        "sampled": 149,
        "active": 30
       },
-      "downloads": 602065294,
-      "downloadsWeighted": 14389015
+      "downloads": 604029355,
+      "downloadsWeighted": 14430705
      },
      "cf": {
       "mods": 1481,
       "modpacks": 126,
-      "downloads": 19134364231,
-      "downloadsWeighted": 953847058
+      "downloads": 19134365166,
+      "downloadsWeighted": 953847073
      }
     },
     {
      "v": "1.9.3",
      "date": "2016-05-10",
      "mr": {
-      "mods": 188,
+      "mods": 191,
       "modpacks": 1,
       "activity": {
        "sampled": 59,
        "active": 17
       },
-      "downloads": 131608118,
-      "downloadsWeighted": 1767548
+      "downloads": 132219412,
+      "downloadsWeighted": 1775546
      },
      "cf": {
       "mods": 192,
@@ -1879,31 +1879,31 @@
    "key": "1.8",
    "date": "2015-12-03",
    "mr": {
-    "mods": 952,
+    "mods": 956,
     "modpacks": 124,
     "activity": {
      "sampled": 150,
      "active": 62
     },
-    "downloads": 1390973360,
-    "downloadsWeighted": 119604209,
+    "downloads": 1397556654,
+    "downloadsWeighted": 120325035,
     "loaders": {
-     "forge": 745,
-     "fabric": 147,
-     "quilt": 43,
-     "neoforge": 43
+     "forge": 744,
+     "fabric": 150,
+     "quilt": 42,
+     "neoforge": 42
     }
    },
    "cf": {
     "mods": 2574,
     "modpacks": 384,
-    "downloads": 19061318332,
-    "downloadsWeighted": 1896370061,
+    "downloads": 19061322283,
+    "downloadsWeighted": 1896370340,
     "loaders": {
      "forge": 2569,
-     "fabric": 468,
-     "quilt": 108,
-     "neoforge": 442
+     "fabric": 469,
+     "quilt": 109,
+     "neoforge": 443
     }
    },
    "versions": [
@@ -1911,34 +1911,34 @@
      "v": "1.8",
      "date": "2014-09-02",
      "mr": {
-      "mods": 225,
+      "mods": 228,
       "modpacks": 1,
       "activity": {
        "sampled": 31,
        "active": 10
       },
-      "downloads": 308335297,
-      "downloadsWeighted": 5416929
+      "downloads": 309420818,
+      "downloadsWeighted": 5434347
      },
      "cf": {
       "mods": 1252,
       "modpacks": 82,
-      "downloads": 9369256331,
-      "downloadsWeighted": 438683866
+      "downloads": 9369257266,
+      "downloadsWeighted": 438683881
      }
     },
     {
      "v": "1.8.1",
      "date": "2014-11-24",
      "mr": {
-      "mods": 178,
+      "mods": 181,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125215665,
-      "downloadsWeighted": 1683896
+      "downloads": 125795977,
+      "downloadsWeighted": 1691438
      },
      "cf": {
       "mods": 262,
@@ -1951,14 +1951,14 @@
      "v": "1.8.2",
      "date": "2015-02-19",
      "mr": {
-      "mods": 178,
+      "mods": 181,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125223358,
-      "downloadsWeighted": 1684072
+      "downloads": 125803750,
+      "downloadsWeighted": 1691617
      },
      "cf": {
       "mods": 249,
@@ -1971,14 +1971,14 @@
      "v": "1.8.3",
      "date": "2015-02-20",
      "mr": {
-      "mods": 178,
+      "mods": 181,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125927497,
-      "downloadsWeighted": 1693891
+      "downloads": 126509451,
+      "downloadsWeighted": 1701459
      },
      "cf": {
       "mods": 245,
@@ -1991,14 +1991,14 @@
      "v": "1.8.4",
      "date": "2015-04-17",
      "mr": {
-      "mods": 177,
+      "mods": 180,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125638680,
-      "downloadsWeighted": 1688337
+      "downloads": 126219860,
+      "downloadsWeighted": 1695890
      },
      "cf": {
       "mods": 235,
@@ -2011,14 +2011,14 @@
      "v": "1.8.5",
      "date": "2015-05-22",
      "mr": {
-      "mods": 177,
+      "mods": 180,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125638680,
-      "downloadsWeighted": 1688337
+      "downloads": 126219860,
+      "downloadsWeighted": 1695890
      },
      "cf": {
       "mods": 237,
@@ -2031,14 +2031,14 @@
      "v": "1.8.6",
      "date": "2015-05-25",
      "mr": {
-      "mods": 177,
+      "mods": 180,
       "modpacks": 1,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125638680,
-      "downloadsWeighted": 1688337
+      "downloads": 126219860,
+      "downloadsWeighted": 1695890
      },
      "cf": {
       "mods": 237,
@@ -2051,14 +2051,14 @@
      "v": "1.8.7",
      "date": "2015-06-05",
      "mr": {
-      "mods": 177,
+      "mods": 180,
       "modpacks": 2,
       "activity": {
        "sampled": 19,
        "active": 7
       },
-      "downloads": 125638738,
-      "downloadsWeighted": 1688351
+      "downloads": 126219919,
+      "downloadsWeighted": 1695904
      },
      "cf": {
       "mods": 248,
@@ -2071,40 +2071,40 @@
      "v": "1.8.8",
      "date": "2015-07-27",
      "mr": {
-      "mods": 235,
+      "mods": 238,
       "modpacks": 2,
       "activity": {
        "sampled": 38,
        "active": 11
       },
-      "downloads": 688496339,
-      "downloadsWeighted": 14738101
+      "downloads": 691257619,
+      "downloadsWeighted": 14796533
      },
      "cf": {
       "mods": 594,
       "modpacks": 21,
-      "downloads": 8671622982,
-      "downloadsWeighted": 344075663
+      "downloads": 8671623917,
+      "downloadsWeighted": 344075678
      }
     },
     {
      "v": "1.8.9",
      "date": "2015-12-03",
      "mr": {
-      "mods": 937,
+      "mods": 941,
       "modpacks": 123,
       "activity": {
        "sampled": 147,
        "active": 62
       },
-      "downloads": 1309884272,
-      "downloadsWeighted": 46318206
+      "downloads": 1316145324,
+      "downloadsWeighted": 46600633
      },
      "cf": {
       "mods": 2017,
       "modpacks": 310,
-      "downloads": 18422094282,
-      "downloadsWeighted": 906566713
+      "downloads": 18422098233,
+      "downloadsWeighted": 906566854
      }
     }
    ]
@@ -2113,31 +2113,31 @@
    "key": "1.7",
    "date": "2014-05-14",
    "mr": {
-    "mods": 1048,
+    "mods": 1051,
     "modpacks": 68,
     "activity": {
      "sampled": 150,
-     "active": 31
+     "active": 32
     },
-    "downloads": 1014754224,
-    "downloadsWeighted": 87547086,
+    "downloads": 1018420896,
+    "downloadsWeighted": 87839269,
     "loaders": {
-     "forge": 927,
-     "fabric": 105,
-     "quilt": 40,
-     "neoforge": 34
+     "forge": 926,
+     "fabric": 108,
+     "quilt": 39,
+     "neoforge": 33
     }
    },
    "cf": {
     "mods": 5408,
     "modpacks": 5286,
-    "downloads": 23954789046,
-    "downloadsWeighted": 3322081455,
+    "downloads": 23954795229,
+    "downloadsWeighted": 3322081946,
     "loaders": {
-     "forge": 5438,
-     "fabric": 489,
-     "quilt": 141,
-     "neoforge": 631
+     "forge": 5445,
+     "fabric": 492,
+     "quilt": 142,
+     "neoforge": 634
     }
    },
    "versions": [
@@ -2145,14 +2145,14 @@
      "v": "1.7.2",
      "date": "2013-10-25",
      "mr": {
-      "mods": 198,
+      "mods": 202,
       "modpacks": 2,
       "activity": {
        "sampled": 27,
        "active": 4
       },
-      "downloads": 72040116,
-      "downloadsWeighted": 1167425
+      "downloads": 72475163,
+      "downloadsWeighted": 1173755
      },
      "cf": {
       "mods": 816,
@@ -2165,14 +2165,14 @@
      "v": "1.7.3",
      "date": "2013-12-06",
      "mr": {
-      "mods": 144,
+      "mods": 147,
       "modpacks": 1,
       "activity": {
        "sampled": 12,
        "active": 2
       },
-      "downloads": 35332470,
-      "downloadsWeighted": 422744
+      "downloads": 35585941,
+      "downloadsWeighted": 425775
      },
      "cf": {
       "mods": 75,
@@ -2185,14 +2185,14 @@
      "v": "1.7.4",
      "date": "2013-12-09",
      "mr": {
-      "mods": 143,
+      "mods": 146,
       "modpacks": 1,
       "activity": {
        "sampled": 15,
        "active": 2
       },
-      "downloads": 48212404,
-      "downloadsWeighted": 578621
+      "downloads": 48518801,
+      "downloadsWeighted": 582248
      },
      "cf": {
       "mods": 185,
@@ -2205,14 +2205,14 @@
      "v": "1.7.5",
      "date": "2014-02-26",
      "mr": {
-      "mods": 142,
+      "mods": 145,
       "modpacks": 1,
       "activity": {
        "sampled": 14,
        "active": 2
       },
-      "downloads": 47928441,
-      "downloadsWeighted": 573103
+      "downloads": 48234063,
+      "downloadsWeighted": 576716
      },
      "cf": {
       "mods": 168,
@@ -2225,14 +2225,14 @@
      "v": "1.7.8",
      "date": "2014-04-09",
      "mr": {
-      "mods": 141,
+      "mods": 144,
       "modpacks": 1,
       "activity": {
        "sampled": 13,
        "active": 2
       },
-      "downloads": 35750567,
-      "downloadsWeighted": 431334
+      "downloads": 36004824,
+      "downloadsWeighted": 434348
      },
      "cf": {
       "mods": 171,
@@ -2245,14 +2245,14 @@
      "v": "1.7.7",
      "date": "2014-04-09",
      "mr": {
-      "mods": 141,
+      "mods": 144,
       "modpacks": 2,
       "activity": {
        "sampled": 13,
        "active": 2
       },
-      "downloads": 35750625,
-      "downloadsWeighted": 431348
+      "downloads": 36004883,
+      "downloadsWeighted": 434363
      },
      "cf": {
       "mods": 166,
@@ -2265,14 +2265,14 @@
      "v": "1.7.6",
      "date": "2014-04-09",
      "mr": {
-      "mods": 141,
+      "mods": 144,
       "modpacks": 1,
       "activity": {
        "sampled": 13,
        "active": 2
       },
-      "downloads": 35750567,
-      "downloadsWeighted": 431334
+      "downloads": 36004824,
+      "downloadsWeighted": 434348
      },
      "cf": {
       "mods": 164,
@@ -2285,14 +2285,14 @@
      "v": "1.7.9",
      "date": "2014-04-14",
      "mr": {
-      "mods": 138,
+      "mods": 141,
       "modpacks": 1,
       "activity": {
        "sampled": 14,
        "active": 2
       },
-      "downloads": 47850769,
-      "downloadsWeighted": 571984
+      "downloads": 48155904,
+      "downloadsWeighted": 575589
      },
      "cf": {
       "mods": 178,
@@ -2305,20 +2305,20 @@
      "v": "1.7.10",
      "date": "2014-05-14",
      "mr": {
-      "mods": 1036,
+      "mods": 1039,
       "modpacks": 67,
       "activity": {
        "sampled": 150,
-       "active": 31
+       "active": 32
       },
-      "downloads": 1014704323,
-      "downloadsWeighted": 42253312
+      "downloads": 1018370576,
+      "downloadsWeighted": 42377322
      },
      "cf": {
       "mods": 5262,
       "modpacks": 5276,
-      "downloads": 23934883595,
-      "downloadsWeighted": 2187441211
+      "downloads": 23934889778,
+      "downloadsWeighted": 2187441462
      }
     }
    ]
@@ -2327,19 +2327,19 @@
    "key": "1.6",
    "date": "2013-09-19",
    "mr": {
-    "mods": 331,
+    "mods": 335,
     "modpacks": 3,
     "activity": {
      "sampled": 150,
-     "active": 24
+     "active": 26
     },
-    "downloads": 138124864,
-    "downloadsWeighted": 7942869,
+    "downloads": 138793234,
+    "downloadsWeighted": 7979739,
     "loaders": {
      "forge": 133,
-     "fabric": 82,
-     "quilt": 36,
-     "neoforge": 25
+     "fabric": 85,
+     "quilt": 35,
+     "neoforge": 24
     }
    },
    "cf": {
@@ -2348,10 +2348,10 @@
     "downloads": 5916012589,
     "downloadsWeighted": 723807410,
     "loaders": {
-     "forge": 965,
-     "fabric": 94,
-     "quilt": 40,
-     "neoforge": 128
+     "forge": 968,
+     "fabric": 95,
+     "quilt": 41,
+     "neoforge": 129
     }
    },
    "versions": [
@@ -2359,14 +2359,14 @@
      "v": "1.6.1",
      "date": "2013-06-28",
      "mr": {
-      "mods": 120,
+      "mods": 124,
       "modpacks": 1,
       "activity": {
        "sampled": 74,
-       "active": 17
+       "active": 19
       },
-      "downloads": 51932303,
-      "downloadsWeighted": 671145
+      "downloads": 52281621,
+      "downloadsWeighted": 675561
      },
      "cf": {
       "mods": 126,
@@ -2379,14 +2379,14 @@
      "v": "1.6.2",
      "date": "2013-07-05",
      "mr": {
-      "mods": 143,
+      "mods": 147,
       "modpacks": 1,
       "activity": {
        "sampled": 96,
-       "active": 18
+       "active": 20
       },
-      "downloads": 53145185,
-      "downloadsWeighted": 748751
+      "downloads": 53497989,
+      "downloadsWeighted": 753409
      },
      "cf": {
       "mods": 424,
@@ -2399,14 +2399,14 @@
      "v": "1.6.4",
      "date": "2013-09-19",
      "mr": {
-      "mods": 329,
+      "mods": 333,
       "modpacks": 3,
       "activity": {
        "sampled": 149,
-       "active": 24
+       "active": 26
       },
-      "downloads": 138119849,
-      "downloadsWeighted": 3557370
+      "downloads": 138788159,
+      "downloadsWeighted": 3571846
      },
      "cf": {
       "mods": 864,
@@ -2421,19 +2421,19 @@
    "key": "1.5",
    "date": "2013-04-25",
    "mr": {
-    "mods": 179,
+    "mods": 183,
     "modpacks": 3,
     "activity": {
      "sampled": 150,
-     "active": 21
+     "active": 24
     },
-    "downloads": 67424860,
-    "downloadsWeighted": 3137916,
+    "downloads": 67826259,
+    "downloadsWeighted": 3156329,
     "loaders": {
      "forge": 76,
-     "fabric": 72,
-     "quilt": 28,
-     "neoforge": 17
+     "fabric": 75,
+     "quilt": 27,
+     "neoforge": 16
     }
    },
    "cf": {
@@ -2442,10 +2442,10 @@
     "downloads": 3025283530,
     "downloadsWeighted": 287449287,
     "loaders": {
-     "forge": 406,
-     "fabric": 63,
-     "quilt": 29,
-     "neoforge": 64
+     "forge": 407,
+     "fabric": 64,
+     "quilt": 30,
+     "neoforge": 65
     }
    },
    "versions": [
@@ -2453,14 +2453,14 @@
      "v": "1.5.1",
      "date": "2013-03-20",
      "mr": {
-      "mods": 138,
+      "mods": 141,
       "modpacks": 1,
       "activity": {
        "sampled": 118,
-       "active": 19
+       "active": 21
       },
-      "downloads": 34141627,
-      "downloadsWeighted": 467134
+      "downloads": 34383189,
+      "downloadsWeighted": 470075
      },
      "cf": {
       "mods": 144,
@@ -2473,14 +2473,14 @@
      "v": "1.5.2",
      "date": "2013-04-25",
      "mr": {
-      "mods": 178,
+      "mods": 182,
       "modpacks": 3,
       "activity": {
        "sampled": 149,
-       "active": 21
+       "active": 24
       },
-      "downloads": 67417005,
-      "downloadsWeighted": 1192298
+      "downloads": 67818379,
+      "downloadsWeighted": 1198239
      },
      "cf": {
       "mods": 408,
@@ -2495,19 +2495,19 @@
    "key": "1.4",
    "date": "2012-12-27",
    "mr": {
-    "mods": 183,
+    "mods": 187,
     "modpacks": 1,
     "activity": {
      "sampled": 150,
-     "active": 20
+     "active": 24
     },
-    "downloads": 71729137,
-    "downloadsWeighted": 3578494,
+    "downloads": 72134901,
+    "downloadsWeighted": 3597619,
     "loaders": {
      "forge": 80,
-     "fabric": 71,
-     "quilt": 28,
-     "neoforge": 17
+     "fabric": 74,
+     "quilt": 27,
+     "neoforge": 16
     }
    },
    "cf": {
@@ -2516,10 +2516,10 @@
     "downloads": 1934832932,
     "downloadsWeighted": 149790849,
     "loaders": {
-     "forge": 196,
-     "fabric": 56,
-     "quilt": 27,
-     "neoforge": 55
+     "forge": 197,
+     "fabric": 57,
+     "quilt": 28,
+     "neoforge": 56
     }
    },
    "versions": [
@@ -2527,14 +2527,14 @@
      "v": "1.4.2",
      "date": "2012-11-24",
      "mr": {
-      "mods": 130,
+      "mods": 133,
       "modpacks": 1,
       "activity": {
        "sampled": 109,
-       "active": 19
+       "active": 22
       },
-      "downloads": 34377444,
-      "downloadsWeighted": 473116
+      "downloads": 34615777,
+      "downloadsWeighted": 476006
      },
      "cf": {
       "mods": 89,
@@ -2547,14 +2547,14 @@
      "v": "1.4.4",
      "date": "2012-12-13",
      "mr": {
-      "mods": 121,
+      "mods": 124,
       "modpacks": 1,
       "activity": {
        "sampled": 99,
-       "active": 18
+       "active": 21
       },
-      "downloads": 19072593,
-      "downloadsWeighted": 231929
+      "downloads": 19251068,
+      "downloadsWeighted": 233948
      },
      "cf": {
       "mods": 68,
@@ -2567,14 +2567,14 @@
      "v": "1.4.6",
      "date": "2012-12-19",
      "mr": {
-      "mods": 142,
+      "mods": 145,
       "modpacks": 1,
       "activity": {
        "sampled": 119,
-       "active": 18
+       "active": 21
       },
-      "downloads": 34230903,
-      "downloadsWeighted": 530214
+      "downloads": 34467610,
+      "downloadsWeighted": 533222
      },
      "cf": {
       "mods": 113,
@@ -2587,14 +2587,14 @@
      "v": "1.4.5",
      "date": "2012-12-19",
      "mr": {
-      "mods": 132,
+      "mods": 135,
       "modpacks": 1,
       "activity": {
        "sampled": 110,
-       "active": 18
+       "active": 21
       },
-      "downloads": 22150770,
-      "downloadsWeighted": 390380
+      "downloads": 22336081,
+      "downloadsWeighted": 392763
      },
      "cf": {
       "mods": 75,
@@ -2607,14 +2607,14 @@
      "v": "1.4.7",
      "date": "2012-12-27",
      "mr": {
-      "mods": 179,
+      "mods": 183,
       "modpacks": 1,
       "activity": {
        "sampled": 147,
-       "active": 20
+       "active": 24
       },
-      "downloads": 69375521,
-      "downloadsWeighted": 1258855
+      "downloads": 69776503,
+      "downloadsWeighted": 1264881
      },
      "cf": {
       "mods": 179,
@@ -2629,19 +2629,19 @@
    "key": "1.3",
    "date": "2012-08-15",
    "mr": {
-    "mods": 149,
+    "mods": 153,
     "modpacks": 1,
     "activity": {
-     "sampled": 149,
-     "active": 25
+     "sampled": 150,
+     "active": 30
     },
-    "downloads": 64362458,
-    "downloadsWeighted": 2940411,
+    "downloads": 64750276,
+    "downloadsWeighted": 2958024,
     "loaders": {
      "forge": 55,
-     "fabric": 70,
-     "quilt": 27,
-     "neoforge": 16
+     "fabric": 73,
+     "quilt": 26,
+     "neoforge": 15
     }
    },
    "cf": {
@@ -2650,10 +2650,10 @@
     "downloads": 822308083,
     "downloadsWeighted": 66513638,
     "loaders": {
-     "forge": 94,
-     "fabric": 46,
-     "quilt": 20,
-     "neoforge": 37
+     "forge": 95,
+     "fabric": 47,
+     "quilt": 21,
+     "neoforge": 38
     }
    },
    "versions": [
@@ -2661,14 +2661,14 @@
      "v": "1.3.1",
      "date": "2012-07-31",
      "mr": {
-      "mods": 114,
+      "mods": 117,
       "modpacks": 1,
       "activity": {
-       "sampled": 114,
-       "active": 21
+       "sampled": 115,
+       "active": 25
       },
-      "downloads": 30928220,
-      "downloadsWeighted": 341513
+      "downloads": 31157302,
+      "downloadsWeighted": 344075
      },
      "cf": {
       "mods": 71,
@@ -2681,14 +2681,14 @@
      "v": "1.3.2",
      "date": "2012-08-15",
      "mr": {
-      "mods": 143,
+      "mods": 147,
       "modpacks": 1,
       "activity": {
-       "sampled": 143,
-       "active": 25
+       "sampled": 146,
+       "active": 30
       },
-      "downloads": 64071878,
-      "downloadsWeighted": 1033932
+      "downloads": 64458878,
+      "downloadsWeighted": 1039410
      },
      "cf": {
       "mods": 97,
@@ -2703,19 +2703,19 @@
    "key": "1.2",
    "date": "2012-03-29",
    "mr": {
-    "mods": 147,
+    "mods": 150,
     "modpacks": 1,
     "activity": {
-     "sampled": 147,
-     "active": 24
+     "sampled": 150,
+     "active": 28
     },
-    "downloads": 72746413,
-    "downloadsWeighted": 4247517,
+    "downloads": 73102131,
+    "downloadsWeighted": 4266560,
     "loaders": {
-     "forge": 71,
-     "fabric": 63,
-     "quilt": 23,
-     "neoforge": 17
+     "forge": 70,
+     "fabric": 66,
+     "quilt": 22,
+     "neoforge": 16
     }
    },
    "cf": {
@@ -2724,10 +2724,10 @@
     "downloads": 1047187761,
     "downloadsWeighted": 68764990,
     "loaders": {
-     "forge": 111,
-     "fabric": 38,
-     "quilt": 17,
-     "neoforge": 41
+     "forge": 112,
+     "fabric": 39,
+     "quilt": 18,
+     "neoforge": 42
     }
    },
    "versions": [
@@ -2735,14 +2735,14 @@
      "v": "1.2.2",
      "date": "2012-02-29",
      "mr": {
-      "mods": 88,
+      "mods": 91,
       "modpacks": 1,
       "activity": {
-       "sampled": 88,
-       "active": 18
+       "sampled": 91,
+       "active": 22
       },
-      "downloads": 17593736,
-      "downloadsWeighted": 178829
+      "downloads": 17767893,
+      "downloadsWeighted": 180713
      },
      "cf": {
       "mods": 47,
@@ -2755,14 +2755,14 @@
      "v": "1.2.1",
      "date": "2012-02-29",
      "mr": {
-      "mods": 89,
+      "mods": 92,
       "modpacks": 1,
       "activity": {
-       "sampled": 89,
-       "active": 18
+       "sampled": 92,
+       "active": 22
       },
-      "downloads": 17761045,
-      "downloadsWeighted": 181394
+      "downloads": 17935631,
+      "downloadsWeighted": 183283
      },
      "cf": {
       "mods": 45,
@@ -2775,14 +2775,14 @@
      "v": "1.2.3",
      "date": "2012-03-01",
      "mr": {
-      "mods": 114,
+      "mods": 117,
       "modpacks": 1,
       "activity": {
-       "sampled": 114,
-       "active": 20
+       "sampled": 117,
+       "active": 24
       },
-      "downloads": 30473054,
-      "downloadsWeighted": 386101
+      "downloads": 30700574,
+      "downloadsWeighted": 388804
      },
      "cf": {
       "mods": 55,
@@ -2795,14 +2795,14 @@
      "v": "1.2.4",
      "date": "2012-03-21",
      "mr": {
-      "mods": 98,
+      "mods": 101,
       "modpacks": 1,
       "activity": {
-       "sampled": 98,
-       "active": 20
+       "sampled": 101,
+       "active": 24
       },
-      "downloads": 30296401,
-      "downloadsWeighted": 363334
+      "downloads": 30523080,
+      "downloadsWeighted": 365917
      },
      "cf": {
       "mods": 53,
@@ -2815,14 +2815,14 @@
      "v": "1.2.5",
      "date": "2012-03-29",
      "mr": {
-      "mods": 144,
+      "mods": 147,
       "modpacks": 1,
       "activity": {
-       "sampled": 144,
-       "active": 24
+       "sampled": 147,
+       "active": 28
       },
-      "downloads": 72739682,
-      "downloadsWeighted": 2022125
+      "downloads": 73095301,
+      "downloadsWeighted": 2029862
      },
      "cf": {
       "mods": 111,
@@ -2837,19 +2837,19 @@
    "key": "1.1",
    "date": "2012-01-11",
    "mr": {
-    "mods": 123,
+    "mods": 126,
     "modpacks": 1,
     "activity": {
-     "sampled": 123,
-     "active": 21
+     "sampled": 126,
+     "active": 25
     },
-    "downloads": 43817487,
-    "downloadsWeighted": 1877683,
+    "downloads": 44072536,
+    "downloadsWeighted": 1888901,
     "loaders": {
-     "forge": 41,
-     "fabric": 63,
-     "quilt": 23,
-     "neoforge": 17
+     "forge": 40,
+     "fabric": 66,
+     "quilt": 22,
+     "neoforge": 16
     }
    },
    "cf": {
@@ -2858,10 +2858,10 @@
     "downloads": 707720849,
     "downloadsWeighted": 37966823,
     "loaders": {
-     "forge": 61,
-     "fabric": 32,
-     "quilt": 18,
-     "neoforge": 34
+     "forge": 62,
+     "fabric": 33,
+     "quilt": 19,
+     "neoforge": 35
     }
    },
    "versions": [
@@ -2869,14 +2869,14 @@
      "v": "1.1",
      "date": "2012-01-11",
      "mr": {
-      "mods": 123,
+      "mods": 126,
       "modpacks": 1,
       "activity": {
-       "sampled": 123,
-       "active": 21
+       "sampled": 126,
+       "active": 25
       },
-      "downloads": 43817487,
-      "downloadsWeighted": 667137
+      "downloads": 44072536,
+      "downloadsWeighted": 670574
      },
      "cf": {
       "mods": 73,
@@ -2891,17 +2891,17 @@
    "key": "1.0",
    "date": "2011-11-17",
    "mr": {
-    "mods": 124,
+    "mods": 128,
     "modpacks": 1,
     "activity": {
-     "sampled": 124,
-     "active": 26
+     "sampled": 128,
+     "active": 29
     },
-    "downloads": 54194714,
-    "downloadsWeighted": 3368550,
+    "downloads": 54481266,
+    "downloadsWeighted": 3384320,
     "loaders": {
      "forge": 32,
-     "fabric": 62,
+     "fabric": 66,
      "quilt": 21,
      "neoforge": 19
     }
@@ -2912,10 +2912,10 @@
     "downloads": 95240455,
     "downloadsWeighted": 3868566,
     "loaders": {
-     "forge": 96,
-     "fabric": 58,
-     "quilt": 23,
-     "neoforge": 47
+     "forge": 98,
+     "fabric": 60,
+     "quilt": 25,
+     "neoforge": 49
     }
    },
    "versions": [
@@ -2923,14 +2923,14 @@
      "v": "1.0",
      "date": "2011-11-17",
      "mr": {
-      "mods": 124,
+      "mods": 128,
       "modpacks": 1,
       "activity": {
-       "sampled": 124,
-       "active": 26
+       "sampled": 128,
+       "active": 29
       },
-      "downloads": 54194714,
-      "downloadsWeighted": 1717131
+      "downloads": 54481266,
+      "downloadsWeighted": 1723783
      },
      "cf": {
       "mods": 72,
